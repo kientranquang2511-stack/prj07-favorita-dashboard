@@ -1,0 +1,6 @@
+﻿variant,description,n_features,dropped_features,CV_RMSLE,CV_RMSLE_std,delta_RMSLE,CV_WMAE,delta_WMAE,CV_MAPE_positive,fit_sec_total
+Full Model,Mô hình đầy đủ toàn bộ 50 đặc trưng,50,None,0.43019,0.01198,0.0,67.284,0.0,32.93,125.5
+Without Promo,Bỏ nhóm Khuyến mãi (5 đặc trưng),45,"onpromotion, log1p_onpromotion, promo_roll_mean_7, promo_roll_mean_30, store_promo_sum",0.43634,0.0131,0.00615,67.943,0.659,33.03,107.7
+Without Holiday/Event,Bỏ nhóm Ngày lễ/Sự kiện (7 đặc trưng),43,"is_national_holiday, is_regional_holiday, is_local_holiday, is_scheduled_holiday, is_event, is_work_day, is_post_earthquake",0.42995,0.01162,-0.00024,67.012,-0.272,32.92,138.68
+Without Oil (WTI),Bỏ nhóm Giá dầu WTI (5 đặc trưng),45,"dcoilwtico_lag16, oil_roll_mean_7_lag16, oil_roll_mean_30_lag16, oil_pct_change_7_lag16, oil_pct_change_30_lag16",0.42898,0.01154,-0.00122,65.491,-1.793,32.8,210.74
+Without Transactions,Bỏ nhóm Giao dịch thu ngân (2 đặc trưng),48,"tx_lag_16, tx_roll_mean_7_lag16",0.42916,0.01149,-0.00103,66.619,-0.665,32.8,143.5

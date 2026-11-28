@@ -1,0 +1,43 @@
+{
+  "train_rows_used": 1054944,
+  "test_rows": 28512,
+  "n_features": 50,
+  "cv_folds": 3,
+  "cv_horizon_days": 16,
+  "lgb_best_iterations_per_fold": [
+    583,
+    551,
+    287
+  ],
+  "lgb_median_best_iter": 551,
+  "holdout_start": "2017-07-31",
+  "holdout_end": "2017-08-15",
+  "holdout_reliable_coverage_pct": 86.51,
+  "wmae_holiday_weight": 1.25,
+  "best_model": "LightGBM",
+  "best_cv_rmsle_mean": 0.43019,
+  "best_holdout_rmsle": 0.44751,
+  "best_holdout_wmae": 75.776,
+  "baseline_holdout_rmsle": 0.58452,
+  "baseline_holdout_wmae": 91.216,
+  "rmsle_improvement_vs_baseline_pct": 23.44,
+  "wmae_improvement_vs_baseline_pct": 16.93,
+  "test_pred_mean": 440.67,
+  "test_pred_median": 27.22,
+  "test_pred_total": 12564463.86,
+  "lgb_categorical_features": [
+    "store_nbr",
+    "cluster",
+    "family_code",
+    "type_code",
+    "city_code",
+    "state_code"
+  ],
+  "ridge_columntransformer_scope": "fit_per_fold_train_only",
+  "duan_smearing_factor": 1.151677,
+  "duan_smearing_holdout_rmsle": 0.47202,
+  "duan_smearing_holdout_wmae": 113.442,
+  "rf50_sensitivity_holdout_rmsle": 0.50376,
+  "rf50_sensitivity_holdout_wmae": 79.568,
+  "elapsed_sec": 1411.07
+}

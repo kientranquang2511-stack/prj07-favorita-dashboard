@@ -1,0 +1,7 @@
+﻿selection_cutoff,max_selection_date,mask_regime,method,masked_points,MAE,RMSLE,selected_winner,is_winner
+2017-06-13,2017-06-12,block_3d,rolling_median_14,45957,118.6934,0.57949,rolling_median_14,True
+2017-06-13,2017-06-12,block_3d,same_dow_median,45957,86.6529,0.62991,rolling_median_14,False
+2017-06-13,2017-06-12,block_3d,ffill_causal,45957,165.3866,0.73737,rolling_median_14,False
+2017-06-13,2017-06-12,random_10pct,rolling_median_14,50860,117.4483,0.61789,rolling_median_14,True
+2017-06-13,2017-06-12,random_10pct,same_dow_median,50860,91.3143,0.68682,rolling_median_14,False
+2017-06-13,2017-06-12,random_10pct,ffill_causal,50860,147.4144,0.73425,rolling_median_14,False

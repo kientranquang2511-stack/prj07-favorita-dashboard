@@ -1,0 +1,6 @@
+﻿scenario,n_injected,tp,fp,fn,precision_pct,recall_pct,fpr_pct,recovery_mae,recovery_rmsle
+All_Anomalies_Combined,292,227,4,65,98.27,77.74,0.0547,334.562,1.10815
+Injected_x10,65,0,0,65,0.0,0.0,0.0,1484.597,2.29699
+Injected_x100,119,119,0,0,100.0,100.0,0.0,6.526,0.29583
+Injected_x1000,108,108,0,0,100.0,100.0,0.0,3.857,0.21972
+Valid_Promo_Peaks_5x_16x,295,0,4,0,0.0,0.0,1.36,36.054,0.35293

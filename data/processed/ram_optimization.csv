@@ -1,0 +1,12 @@
+﻿benchmark_group,table_key,ram_raw_df_mb,ram_clean_before_opt_mb,ram_clean_df_mb,df_ram_saved_pct,parquet_size_mb,stage_process_rss_mb,rss_before_mib,rss_after_mib,rss_delta_mib,isolated_subprocess_peak_mib,ram_raw_mb,ram_clean_after_opt_mb,reduction_vs_raw_pct,peak_rss_mb,chunk100k_max_df_mb,chunk100k_rss_mb,chunk100k_sec,runtime_sec,parity_verified
+dataframe_optimization,holidays,0.034,0.036,0.015,55.88,0.013,1988.703,779.125,779.473,0.348,,0.034,0.015,55.88,1988.703,,,,0.195,True
+dataframe_optimization,oil,0.034,0.023,0.019,44.12,0.023,1988.703,779.477,448.5,-330.977,,0.034,0.019,44.12,1988.703,,,,0.091,True
+dataframe_optimization,submission,0.717,0.326,0.326,54.53,0.322,1988.703,459.445,453.379,-6.066,,0.717,0.326,54.53,1988.703,,,,0.1,True
+dataframe_optimization,stores,0.003,0.003,0.002,33.33,0.005,1988.703,448.5,448.559,0.059,,0.003,0.002,33.33,1988.703,,,,0.045,True
+dataframe_optimization,test,1.825,1.19,0.572,68.66,0.348,1988.703,777.094,779.105,2.011,,1.825,0.572,68.66,1988.703,,,,0.284,True
+dataframe_optimization,train,232.231,171.019,105.89,54.4,48.675,1988.703,507.938,785.684,277.746,1835.109,232.231,105.89,54.4,1988.703,7.807,142.453,11.222,31.919,True
+dataframe_optimization,transactions,3.123,1.513,1.274,59.21,0.66,1988.703,452.254,457.059,4.805,,3.123,1.274,59.21,1988.703,,,,1.565,True
+dataframe_optimization,master_table,237.828,237.828,151.681,36.22,36.122,1988.703,583.289,845.805,262.516,,237.828,151.681,36.22,1988.703,,,,11.784,True
+same_task_csv_read,stage_full_csv_read_isolated,232.231,0.0,0.0,0.0,0.0,721.227,17.441,373.723,356.282,721.227,232.231,0.0,0.0,721.227,,,10.905,10.905,True
+same_task_csv_read,stage_chunked_load_100k_isolated,0.0,0.0,7.807,0.0,0.0,142.453,17.523,110.289,92.766,142.453,0.0,7.807,0.0,142.453,7.807,142.453,11.222,11.222,True
+isolated_pipeline_stage,stage_train_cleaning_isolated,0.0,0.0,0.0,0.0,0.0,1835.109,17.535,671.879,654.344,1835.109,0.0,0.0,0.0,1835.109,,,58.844,58.844,True

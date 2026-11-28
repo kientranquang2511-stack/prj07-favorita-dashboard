@@ -1,0 +1,351 @@
+date,type,locale,locale_name,description,transferred
+2012-03-02,Holiday,Local,unknown,Fundacion de Manta,-1
+2012-04-01,HOLIDAY,Regional,Cotopaxi,Provincializacion de Cotopaxi,False
+2012-04-12,Holiday,Local,Cuenca,  Fundacion de Cuenca,-
+2012-04-14,holiday,Local,  Libertad,  Cantonizacion de Libertad,False
+2012-04-21,HOLIDAY,  Local,Riobamba,Cantonizacion de Riobamba   ,False kg
+2012/05/12,Holiday,Local   ,Puyo,chưa rõ,
+2012/06/23,Holiday,Local,Guaranda,null,?
+,NULL,Regional,imbabura,Provincializacion de Imbabura,False
+2012-06-25,Holiday,Local   ,Latacunga,Cantonizacion de Latacunga,null
+2012-06-25,Holiday,  Local,Machala,Fundacion de Machala,False
+2012-07-03,Holiday,Local,NULL,Fundacion de Santo Domingo,False
+2012-07-03,Holiday,Local,el carmen,Cantonizacion de El Carmen,False
+2012-07-23,Holiday   ,Local,Cayambe   ,Cantonizacion de Cayambe,False
+2012-08-05,Holiday,  Local,Esmeraldas,  Fundacion de Esmeraldas,False
+2012-08-10,Holiday,National,Ecuador,Primer Grito de Independencia,False
+2012-08-15,Holiday,Local,riobamba,Fundacion de Riobamba,-
+2012-08-24,Holiday,  Local,Ambato,fundacion de ambato,
+2012-09-28,?,local,Ibarra,unknown,False
+2012-10-07,unknown,None,quevedo,Cantonizacion de Quevedo,-1
+2012/10/09,Holiday,NULL,Ecuador,unknown,null
+2012-10-12,Transfer,National,Ecuador   ,Traslado Independencia de Guayaquil   ,9999
+2012-11-02,Holiday   ,?,Ecuador,Dia de Difuntos,False
+2012/11/03,Holiday   ,  Nation,Ecuador,Independencia de Cuenca,False
+N/A,Holiday,Regional,,Provincializacion de Santo Domingo,False
+2012-11-07,,Regional,Santa Elena,PROVINCIALIZACION SANTA ELENA,False
+2012-11-10,Holiday,  Local,Guaranda,INDEPENDENCIA DE GUARANDA,False
+2012-11-11,null,Local,null,chưa rõ,False
+2012-11-12,Holiday,  Local,Ambato,Independencia de Ambato,?
+2012-12-05,Additional,  Local,Quito,FUNDACION DE QUITO-1,False
+2012-12-06,Holiday,?,Quito,Fundacion de Quito,
+2012-12-08,,local,Loja,FUNDACION DE LOJA,False
+2012/12/21,  Addition,?,Ecuador,Navidad-4,False
+2012-12-22,Holiday   ,?,Salinas,  Cantonizacion de Salinas,False
+2012-12-22,Additional,National,Ecuador,Navidad-3,False
+2012-12-23,Additional,National,NULL,None,9999
+2012-12-24,Bridge,National,ecuador,N/A,N/A
+2012/12/24,additional,  Nation,unknown,,False
+2012-12-25,Holiday,National,Ecuador,Navidad,False
+2012-12-26,  Addition,National,Ecuador,Navidad+1,False
+2012/12/31,Bridge,National,Ecuador,Puente Primer dia del ano   ,-
+2012/12/31,Additional,National,Ecuador,Primer dia del ano-1,False
+2013-01-01,holiday,National,ecuador,Primer dia del ano,False
+2013-01-05,WORK DAY,national,ecuador,recupero puente navidad,False
+2013-01-12,Work Day,NATIONAL,unknown,Recupero puente primer dia del ano,null
+2013-02-11,HOLIDAY,National,NULL,Carnaval   ,False
+2013-02-12,Holiday   ,National,Ecuador,Carnaval,False
+2013-03-02,HOLIDAY,Local,Manta,None,False
+2013/04/01,chưa rõ,Regional,Cotopaxi,,False
+2013/04/12,Holiday,  Local,cuenca,null,False
+2013-04-14,Holiday,local,Libertad,CANTONIZACION DE LIBERTAD,False
+2013-04-21,Holiday,Local   ,Riobamba,Cantonizacion de Riobamba,False
+2013-04-29,Holiday,national,Ecuador,Viernes Santo,False
+2013-05-01,Holiday,National,Ecuador,Dia del Trabajo,False
+2013-05-11,  Addition,National,Ecuador,Dia de la Madre-1,False VND
+2013-05-12,Holiday   ,Local,Puyo,CANTONIZACION DEL PUYO,False
+2013/05/12,Event,National,ECUADOR,Dia de la Madre,None
+2013-05-24,Holiday,National,Ecuador,unknown,False
+2013-06-23,Holiday,Local,guaranda,cantonizacion de guaranda,False USD
+2013-06-25,Holiday,regional,  Imbabura,provincializacion de imbabura,False
+None,Holiday,local,,FUNDACION DE MACHALA,False
+2013-06-25,holiday,Local,Latacunga,Cantonizacion de Latacunga,False
+2013-07-03,Holiday,Local,el carmen,Cantonizacion de El Carmen,False
+2013-07-03,?,Local,Santo Domingo,  Fundacion de Santo Domingo,False đ
+2013/07/23,Holiday,local,Cayambe,Cantonizacion de Cayambe,
+2013-07-24,Additional,?,Guayaquil,FUNDACION DE GUAYAQUIL-1,False
+2013/07/25,HOLIDAY,local,Guayaquil,Fundacion de Guayaquil   ,False kg
+2013-08-05,Holiday,Local,Esmeraldas,chưa rõ,False
+2013-08-10,unknown,National,Ecuador,Primer Grito de Independencia   ,False đ
+2013-08-15,HOLIDAY,chưa rõ,Riobamba,  Fundacion de Riobamba,False
+2013-08-24,null,Local,AMBATO,fundacion de ambato,False
+2013-09-28,Holiday,  Local,Ibarra,N/A,False
+2013-10-07,Holiday,Local,  Quevedo,Cantonizacion de Quevedo,False
+2013-10-09,Holiday   ,National,Ecuador,Independencia de Guayaquil,True
+2013-10-11,Transfer,National,Ecuador,traslado independencia de guayaquil,N/A
+2013-11-02,Holiday,National,Ecuador,Dia de Difuntos,False
+2013-11-03,Holiday,National,Ecuador,Independencia de Cuenca,null
+?,?,Regional,Santo Domingo de los Tsachilas,Provincializacion de Santo Domingo,False %
+null,HOLIDAY,Regional,Santa Elena,  Provincializacion Santa Elena,9999
+2013-11-10,Holiday,Local,Guaranda   ,independencia de guaranda,False
+,?,Local,Latacunga,Independencia de Latacunga,False
+2013-11-12,HOLIDAY,  Local,Ambato,independencia de ambato,N/A
+2013-12-05,Additional,Local,Quito,Fundacion de Quito-1,False
+2013/12/06,Holiday,  Local,QUITO,Fundacion de Quito,False
+2013-12-08,HOLIDAY,Local,Loja,Fundacion de Loja,-
+2013-12-21,  Addition,National,ECUADOR,  Navidad-4,
+2013-12-22,Additional,National,  Ecuador,navidad-3,False
+2013-12-22,HOLIDAY,Local,Salinas,Cantonizacion de Salinas   ,False
+2013-12-23,Additional,National,Ecuador,Navidad-2,False %
+2013-12-24,Additional,National,null,Navidad-1,null
+2013-12-25,  Holiday,National,Ecuador   ,Navidad   ,False
+None,Additional,  Nation,ECUADOR,Navidad+1   ,False
+2013/12/31,ADDITIONAL,None,Ecuador,Primer dia del ano-1,?
+2014-01-01,Holiday,National,Ecuador   ,PRIMER DIA DEL ANO,False
+2014-03-02,Holiday   ,local,Manta,Fundacion de Manta,?
+-,Holiday,  Nation,Ecuador,Carnaval,False
+2014-03-04,Holiday,None,Ecuador,Carnaval,False
+None,?,  Region,Cotopaxi,Provincializacion de Cotopaxi   ,False
+2014-04-12,Holiday,LOCAL,Cuenca,fundacion de cuenca,?
+2014-04-14,Holiday,LOCAL,Libertad,Cantonizacion de Libertad,False
+2014-04-18,Holiday,National,  Ecuador,Viernes Santo,False kg
+2014-04-21,Holiday,,Riobamba,Cantonizacion de Riobamba,False
+2014-05-01,Holiday,NATIONAL,Ecuador,Dia del Trabajo,?
+2014-05-10,Additional,National,Ecuador,Dia de la Madre-1,False
+2014-05-11,  Event,National,ecuador,Dia de la Madre,False
+2014-05-12,Holiday,Local   ,PUYO,CANTONIZACION DEL PUYO,False đ
+2014-05-24,Holiday   ,national,Ecuador,Batalla de Pichincha   ,False
+2014-06-12,Event,NATIONAL,Ecuador,None,False
+2014-06-15,N/A,National,Ecuador,Mundial de futbol Brasil: Ecuador-Suiza,False
+2014-06-20,event,National,Ecuador   ,mundial de futbol brasil: ecuador-honduras,False
+2014-06-23,?,None,Guaranda,None,N/A
+2014-06-25,Holiday,Local,Latacunga,  Cantonizacion de Latacunga,False
+2014-06-25,Holiday,local,Machala,Fundacion de Machala,False
+,Holiday   ,  Region,imbabura,Provincializacion de Imbabura   ,False
+2014-06-25,event,National,N/A,MUNDIAL DE FUTBOL BRASIL: ECUADOR-FRANCIA,False đ
+2014-06-28,Event,National,NULL,Mundial de futbol Brasil: Octavos de Final,False
+2014-06-29,null,national,unknown,Mundial de futbol Brasil: Octavos de Final,False
+2014-06-30,null,National,ecuador,Mundial de futbol Brasil: Octavos de Final,?
+2014-07-01,Event,National,Ecuador,mundial de futbol brasil: octavos de final,False
+2014-07-03,Holiday,chưa rõ,El Carmen,Cantonizacion de El Carmen,False
+2014/07/03,Holiday,Local,santo domingo,Fundacion de Santo Domingo,False
+2014-07-04,,national,chưa rõ,Mundial de futbol Brasil: Cuartos de Final,False
+2014-07-05,Event,NATIONAL,Ecuador,Mundial de futbol Brasil: Cuartos de Final,False
+2014-07-08,NULL,National,Ecuador   ,unknown,False USD
+2014-07-09,Event,National,None,mundial de futbol brasil: semifinales,False
+2014/07/12,EVENT,National,Ecuador,Mundial de futbol Brasil: Tercer y cuarto lugar,N/A
+2014-07-13,Event,NATIONAL,,Mundial de futbol Brasil: Final,False
+2014-07-23,Holiday   ,Local,cayambe,Cantonizacion de Cayambe,False
+2014-07-24,Additional,Local,Guayaquil,FUNDACION DE GUAYAQUIL-1,null
+NULL,Holiday,Local,Guayaquil,FUNDACION DE GUAYAQUIL,False
+2014-08-05,  Holiday,Local,?,fundacion de esmeraldas,False
+2014-08-10,Holiday,National,ecuador,  Primer Grito de Independencia,False
+None,Holiday   ,  Local,Riobamba,Fundacion de Riobamba,False
+null,  Holiday,Local,Ambato   ,  Fundacion de Ambato,False đ
+2014/09/28,Holiday,LOCAL,Ibarra,Fundacion de Ibarra,False
+2014-10-07,Holiday   ,LOCAL,Quevedo,  Cantonizacion de Quevedo,9999
+2014-10-09,holiday,National,Ecuador,Independencia de Guayaquil,None
+2014-10-10,Transfer,,ECUADOR,Traslado Independencia de Guayaquil,False
+2014-11-02,HOLIDAY,National,Ecuador,Dia de Difuntos,None
+2014/11/03,holiday,National,Ecuador,INDEPENDENCIA DE CUENCA,False
+2014-11-06,Holiday,regional,Santo Domingo de los Tsachilas,  Provincializacion de Santo Domingo,False kg
+2014/11/07,Holiday,Regional,Santa Elena,Provincializacion Santa Elena,False
+NULL,None,chưa rõ,Guaranda   ,N/A,False đ
+2014-11-11,NULL,?,Latacunga,Independencia de Latacunga,-
+2014-11-12,Holiday,Local   ,  Ambato,Independencia de Ambato,False
+2014/11/28,,chưa rõ,NULL,Black Friday,null
+,Event   ,National,ECUADOR,CYBER MONDAY,False
+2014-12-05,Additional,Local,Quito,Fundacion de Quito-1,False
+2014-12-06,Holiday,null,QUITO,Fundacion de Quito,False
+2014-12-08,holiday,local,NULL,Fundacion de Loja,False %
+2014-12-20,chưa rõ,National,Ecuador,Recupero Puente Navidad,False
+2014-12-21,Additional,  Nation,Ecuador,Navidad-4,False
+?,Holiday,Local,Salinas,Cantonizacion de Salinas,False
+2014-12-22,?,NULL,Ecuador,navidad-3,False
+2014-12-23,Additional,  Nation,ECUADOR,Navidad-2,False
+N/A,Additional,national,Ecuador,Navidad-1,False
+2014-12-25,NULL,  Nation,ecuador,Navidad,False
+2014-12-26,Bridge   ,National,Ecuador,unknown,False
+2014-12-26,Additional,National,Ecuador,Navidad+1,False
+2014-12-31,Additional,National,Ecuador,NULL,False
+2015-01-01,Holiday,National,Ecuador,  Primer dia del ano,False
+2015-01-02,Bridge,National,Ecuador,Puente Primer dia del ano   ,False
+2015-01-10,NULL,NATIONAL,Ecuador,recupero puente primer dia del ano,False
+2015-02-16,NULL,,Ecuador,CARNAVAL,
+2015-02-17,  Holiday,National,ECUADOR,chưa rõ,False
+2015-03-02,Holiday,Local,Manta   ,FUNDACION DE MANTA,-
+2015-04-01,Holiday,,  Cotopaxi,N/A,False
+2015/04/03,Holiday,National,Ecuador,VIERNES SANTO,
+2015-04-12,Holiday,Local,Cuenca,Fundacion de Cuenca,9999
+2015-04-14,Holiday   ,Local,Libertad,Cantonizacion de Libertad,False
+2015-04-21,Holiday,LOCAL,Riobamba,Cantonizacion de Riobamba,False
+2015-05-01,Holiday,national,Ecuador   ,dia del trabajo,False
+2015-05-09,chưa rõ,national,Ecuador,chưa rõ,False
+-,Event,National,Ecuador,DIA DE LA MADRE,False
+2015-05-12,Holiday,None,Puyo,None,False
+2015-05-24,HOLIDAY,chưa rõ,Ecuador,Batalla de Pichincha,None
+2015-06-23,HOLIDAY,Local,  Guaranda,Cantonizacion de Guaranda,False
+-,Holiday,Local,Machala,Fundacion de Machala   ,N/A
+NULL,Holiday,Regional,imbabura,PROVINCIALIZACION DE IMBABURA,False
+2015-06-25,Holiday,  Local,Latacunga,Cantonizacion de Latacunga   ,?
+2015/07/03,Holiday,local,El Carmen,Cantonizacion de El Carmen,False
+2015-07-03,Holiday   ,Local,  Santo Domingo,Fundacion de Santo Domingo,False
+2015/07/23,Holiday   ,None,Cayambe,Cantonizacion de Cayambe,False
+2015-07-24,HOLIDAY,null,Guayaquil,unknown,False
+2015-07-25,Holiday,  Local,Guayaquil   ,FUNDACION DE GUAYAQUIL,False
+2015-08-05,Holiday   ,Local   ,Esmeraldas,FUNDACION DE ESMERALDAS,null
+2015-08-10,Holiday,National,,N/A,False
+2015-08-15,holiday,Local,Riobamba,Fundacion de Riobamba,False
+2015-08-24,Holiday,Local,Ambato,  Fundacion de Ambato,False
+2015-09-28,?,Local,Ibarra,Fundacion de Ibarra   ,False
+2015-10-07,Holiday,Local,Quevedo,chưa rõ,False
+2015-10-09,Holiday,  Nation,Ecuador,Independencia de Guayaquil   ,False
+2015-11-02,  Holiday,chưa rõ,Ecuador,dia de difuntos,False
+N/A,HOLIDAY,national,Ecuador,Independencia de Cuenca,False
+2015/11/06,Holiday,Regional,Santo Domingo de los Tsachilas,Provincializacion de Santo Domingo   ,False
+2015-11-07,Holiday,Regional,Santa Elena,Provincializacion Santa Elena,None
+2015-11-10,Holiday,Local,  Guaranda,Independencia de Guaranda,False đ
+2015-11-11,Holiday,chưa rõ,Latacunga,Independencia de Latacunga,None
+2015/11/12,Holiday,Local,Ambato,Independencia de Ambato,?
+NULL,Event,national,Ecuador,Black Friday,False
+2015-11-30,Event,national,Ecuador,Cyber Monday   ,False
+2015-12-05,Additional,Local,Quito,N/A,False
+2015-12-06,,Local,QUITO,fundacion de quito,False
+?,Holiday,Local   ,LOJA,chưa rõ,False
+2015-12-21,Additional,,Ecuador,NAVIDAD-4,False
+2015-12-22,Additional,National,Ecuador,navidad-3,False
+2015-12-22,Holiday,Local   ,Salinas   ,Cantonizacion de Salinas   ,False
+2015-12-23,  Addition,national,null,Navidad-2,9999
+2015-12-24,Additional,  Nation,Ecuador,N/A,-1
+2015/12/25,Holiday   ,NATIONAL,ECUADOR,Navidad,False
+2015/12/26,Additional,NATIONAL,Ecuador,Navidad+1,False
+2015-12-31,Additional,national,Ecuador,Primer dia del ano-1,False
+2016-01-01,Holiday   ,null,Ecuador,primer dia del ano,False
+NULL,HOLIDAY,National,Ecuador,Carnaval,9999
+,  Holiday,unknown,Ecuador,unknown,False
+2016/03/02,Holiday,  Local,Manta,  Fundacion de Manta,False
+2016-03-25,Holiday,  Nation,Ecuador,Viernes Santo,False
+2016-04-01,N/A,Regional,Cotopaxi,provincializacion de cotopaxi,False
+2016-04-12,Holiday,Local,cuenca,fundacion de cuenca,null
+2016/04/14,Holiday,unknown,LIBERTAD,Cantonizacion de Libertad,False
+2016-04-16,event,National,Ecuador,Terremoto Manabi,False đ
+2016-04-17,?,National,Ecuador,Terremoto Manabi+1,False
+2016-04-18,EVENT,National,N/A,,False
+2016-04-19,Event   ,national,Ecuador,TERREMOTO MANABI+3,False
+2016-04-20,Event,NATIONAL,Ecuador,Terremoto Manabi+4,-
+2016-04-21,Holiday,  Local,Riobamba,Cantonizacion de Riobamba,False
+2016-04-21,EVENT,national,Ecuador,?,False
+2016-04-22,Event,national,ecuador,NULL,9999
+2016-04-23,Event,National,Ecuador,Terremoto Manabi+7,False
+null,unknown,national,Ecuador,TERREMOTO MANABI+8,False
+2016-04-25,event,NULL,unknown,  Terremoto Manabi+9,False
+NULL,EVENT,national,Ecuador,,9999
+-,unknown,NATIONAL,Ecuador,terremoto manabi+11,False
+,  Event,NATIONAL,Ecuador,Terremoto Manabi+12,N/A
+2016-04-29,Event,National,Ecuador,  Terremoto Manabi+13,False
+2016-04-30,Event,National,ECUADOR,terremoto manabi+14,False %
+2016/05/01,Holiday,NATIONAL,Ecuador,Dia del Trabajo,False %
+2016-05-01,Event   ,National,Ecuador,Terremoto Manabi+15,False
+2016/05/02,Event,National,ecuador,Terremoto Manabi+16,False kg
+2016-05-03,N/A,National,Ecuador,Terremoto Manabi+17,
+,Event,National,Ecuador,Terremoto Manabi+18,null
+null,Event,unknown,Ecuador,Terremoto Manabi+19,False
+2016-05-06,Event,National,ecuador,TERREMOTO MANABI+20,False
+2016/05/07,None,  Nation,Ecuador,Dia de la Madre-1,False
+?,Event,  Nation,Ecuador,terremoto manabi+21,False
+,Event,National,Ecuador,Terremoto Manabi+22   ,False
+2016-05-08,Event,NATIONAL,Ecuador,Dia de la Madre,
+2016-05-09,EVENT,NATIONAL,Ecuador,Terremoto Manabi+23,None
+2016/05/10,Event,National,ECUADOR,Terremoto Manabi+24,?
+2016-05-11,Event,National,Ecuador,Terremoto Manabi+25,False đ
+2016-05-12,HOLIDAY,null,Puyo,Cantonizacion del Puyo,False
+2016/05/12,Event,national,Ecuador,terremoto manabi+26,False
+2016-05-13,Event,National,Ecuador,Terremoto Manabi+27,False
+2016-05-14,null,national,Ecuador,TERREMOTO MANABI+28,False
+null,None,national,null,Terremoto Manabi+29,False %
+2016-05-16,Event,  Nation,Ecuador,  Terremoto Manabi+30,False USD
+,Holiday,National,  Ecuador,batalla de pichincha,True
+2016/05/27,Transfer,National,Ecuador,TRASLADO BATALLA DE PICHINCHA,-
+2016-06-23,null,Local   ,Guaranda   ,Cantonizacion de Guaranda,False
+null,Holiday,Local,null,Fundacion de Machala,False
+2016-06-25,Holiday,Regional,  Imbabura,?,False
+2016-06-25,HOLIDAY,Local,Latacunga,Cantonizacion de Latacunga,False
+2016-07-03,Holiday,Local   ,El Carmen,Cantonizacion de El Carmen,None
+2016/07/03,HOLIDAY,Local,Santo Domingo,Fundacion de Santo Domingo,False
+2016-07-23,Holiday,Local,Cayambe,Cantonizacion de Cayambe,False
+2016-07-24,additional,Local,Guayaquil,Fundacion de Guayaquil-1,N/A
+None,  Transfer,Local,Guayaquil,Traslado Fundacion de Guayaquil   ,False đ
+2016-07-25,holiday,local,  Guayaquil,Fundacion de Guayaquil,null
+2016-08-05,holiday,Local,ESMERALDAS,FUNDACION DE ESMERALDAS,False
+NULL,None,National,Ecuador,primer grito de independencia,True
+2016-08-12,Transfer,National,Ecuador,Traslado Primer Grito de Independencia,N/A
+2016-08-15,Holiday   ,Local,Riobamba,Fundacion de Riobamba,False
+2016-08-24,Holiday,Local,Ambato,  Fundacion de Ambato,False
+2016-09-28,Holiday,N/A,Ibarra,fundacion de ibarra,False
+2016-10-07,holiday,Local,Quevedo,Cantonizacion de Quevedo,False kg
+2016-10-09,holiday,NATIONAL,Ecuador,Independencia de Guayaquil,False
+2016-11-02,Holiday,National,Ecuador   ,Dia de Difuntos,False
+2016-11-03,Holiday,NATIONAL,Ecuador,N/A,False
+2016-11-04,null,National,Ecuador,Puente Dia de Difuntos   ,False
+2016-11-06,Holiday,Regional,SANTO DOMINGO DE LOS TSACHILAS,PROVINCIALIZACION DE SANTO DOMINGO,False
+2016-11-07,unknown,REGIONAL,Santa Elena,PROVINCIALIZACION SANTA ELENA,
+2016-11-10,Holiday,Local,Guaranda,INDEPENDENCIA DE GUARANDA,?
+2016-11-11,Holiday,local,Latacunga   ,Independencia de Latacunga,False
+2016/11/12,Holiday,local,None,Independencia de Ambato   ,-1
+2016-11-12,,National,Ecuador,Recupero Puente Dia de Difuntos   ,False
+2016-11-25,Event,  Nation,Ecuador,black friday,False
+2016-11-28,?,national,Ecuador,None,False
+?,Additional,,Quito,Fundacion de Quito-1,
+2016-12-06,Holiday,Local   ,Quito,?,False
+2016-12-08,?,  Local,  Loja,Fundacion de Loja,False
+2016-12-21,?,NATIONAL,ecuador,Navidad-4,False
+?,Additional,unknown,Ecuador,Navidad-3,False
+2016-12-22,Holiday,Local   ,Salinas   ,Cantonizacion de Salinas,False
+2016/12/23,additional,National,Ecuador,NAVIDAD-2,9999
+2016/12/24,unknown,National,Ecuador,NAVIDAD-1,False
+2016-12-25,HOLIDAY,National,ecuador,  Navidad,False
+2016-12-26,Additional,NATIONAL,Ecuador,Navidad+1   ,False
+2016/12/31,  Addition,National,  Ecuador,Primer dia del ano-1,False
+2017-01-01,HOLIDAY,National,Ecuador,Primer dia del ano,-1
+2017-01-02,Transfer,National,Ecuador,Traslado Primer dia del ano   ,False
+2017-02-27,HOLIDAY,NATIONAL,Ecuador,Carnaval,False
+N/A,Holiday   ,  Nation,Ecuador,Carnaval,False VND
+?,Holiday,Local,Manta,fundacion de manta,False
+?,chưa rõ,Regional,Cotopaxi,provincializacion de cotopaxi,False
+2017-04-12,Holiday,Local,Cuenca,Fundacion de Cuenca,9999
+2017-04-13,TRANSFER,Local,Cuenca,Fundacion de Cuenca,False
+2017-04-14,Holiday,Local,?,null,
+2017-04-14,HOLIDAY,National,Ecuador,Viernes Santo,False
+2017/04/21,Holiday   ,LOCAL,Riobamba,  Cantonizacion de Riobamba,False
+2017-05-01,  Holiday,National,N/A,Dia del Trabajo   ,False
+2017/05/12,  Holiday,  Local,  Puyo,Cantonizacion del Puyo,False
+2017/05/13,NULL,national,Ecuador,Dia de la Madre-1,False
+2017-05-14,Event,National,Ecuador,Dia de la Madre,null
+2017-05-24,Holiday,NATIONAL,Ecuador,batalla de pichincha,True kg
+2017-05-26,TRANSFER,  Nation,Ecuador,Traslado Batalla de Pichincha,False
+2017/06/23,Holiday,  Local,Guaranda,CANTONIZACION DE GUARANDA,False
+2017-06-25,Holiday,chưa rõ,Imbabura,?,False
+2017-06-25,Holiday,local,Latacunga,Cantonizacion de Latacunga,False
+2017-06-25,holiday,Local,Machala,Fundacion de Machala,False USD
+2017-07-03,Holiday,  Local,El Carmen,Cantonizacion de El Carmen,False
+,Holiday,Local,Santo Domingo,  Fundacion de Santo Domingo,N/A
+2017-07-23,,Local,CAYAMBE,Cantonizacion de Cayambe,False
+2017-07-24,Additional,Local,GUAYAQUIL,  Fundacion de Guayaquil-1,False
+2017-07-25,ADDITIONAL,Local,Guayaquil,null,False
+2017-08-05,HOLIDAY,Local   ,Esmeraldas,fundacion de esmeraldas,False
+2017/08/10,Holiday,National,Ecuador,primer grito de independencia,True
+2017-08-11,Transfer,National,Ecuador   ,Traslado Primer Grito de Independencia,False
+,Holiday,LOCAL,Riobamba,Fundacion de Riobamba,False
+2017-08-24,Holiday   ,chưa rõ,Ambato,Fundacion de Ambato,-1
+-,Holiday,LOCAL,Ibarra,Fundacion de Ibarra,True
+2017-09-29,  Transfer,NULL,Ibarra,,False
+2017-10-07,NULL,null,  Quevedo,Cantonizacion de Quevedo,False
+2017-10-09,Holiday,National,Ecuador,Independencia de Guayaquil   ,False
+2017-11-02,Holiday,National,  Ecuador,  Dia de Difuntos,False đ
+2017-11-03,null,National,Ecuador,Independencia de Cuenca,9999
+2017-11-06,  Holiday,,SANTO DOMINGO DE LOS TSACHILAS,Provincializacion de Santo Domingo,None
+N/A,holiday,regional,Santa Elena,Provincializacion Santa Elena   ,False kg
+2017-11-10,Holiday,local,Guaranda,INDEPENDENCIA DE GUARANDA,-1
+2017-11-11,Holiday,unknown,Latacunga,?,False
+2017-11-12,holiday,Local,Ambato,Independencia de Ambato,False
+2017/12/05,Additional,local,Quito,  Fundacion de Quito-1,False
+2017-12-06,Holiday,Local,Quito,Fundacion de Quito,True
+2017-12-08,Holiday   ,Local,Loja,Fundacion de Loja,9999
+2017/12/08,Transfer,Local,Quito,TRASLADO FUNDACION DE QUITO,null
+2017-12-21,Additional,National,ecuador,NAVIDAD-4,?
+2017-12-22,Holiday,LOCAL,Salinas,CANTONIZACION DE SALINAS,False
+2017-12-22,Additional,National,ECUADOR,unknown,False
+2017/12/23,ADDITIONAL,NATIONAL,Ecuador   ,Navidad-2,False
+,  Addition,national,Ecuador,navidad-1,False
+2017-12-25,Holiday,national,ECUADOR,Navidad,9999
+2017-12-26,Additional,National,ECUADOR,Navidad+1,False

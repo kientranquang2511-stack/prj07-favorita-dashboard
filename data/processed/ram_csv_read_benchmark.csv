@@ -1,0 +1,3 @@
+﻿task_method,read_strategy,table_key,row_count,n_chunks,id_sum,sales_numeric_sum,max_chunk_df_mb,rss_before_mib,rss_after_mib,rss_delta_mib,process_peak_rss_mib,runtime_sec,parity_verified
+full_csv_read,"pd.read_csv(dtype=str, keep_default_na=False)",train,3000888,1,4502662893828,4197657752.694,232.231,17.441,373.723,356.282,721.227,10.905,True
+chunked_csv_read_100k,"pd.read_csv(..., chunksize=100_000)",train,3000888,31,4502662893828,4197657752.694,7.807,17.523,110.289,92.766,142.453,11.222,True

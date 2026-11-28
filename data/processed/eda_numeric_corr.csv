@@ -1,0 +1,11 @@
+﻿method,variable,sales,onpromotion,transactions,dcoilwtico,active_promo_skus,n_store_days
+spearman,sales,1.0,0.4886,0.7945,-0.3076,0.5123,90936
+spearman,onpromotion,0.4886,1.0,0.049,-0.6637,0.9391,90936
+spearman,transactions,0.7945,0.049,1.0,0.0403,0.0851,90936
+spearman,dcoilwtico,-0.3076,-0.6637,0.0403,1.0,-0.6253,90936
+spearman,active_promo_skus,0.5123,0.9391,0.0851,-0.6253,1.0,90936
+pearson,sales,1.0,0.3379,0.8124,-0.2828,0.4556,90936
+pearson,onpromotion,0.3379,1.0,0.0776,-0.493,0.7441,90936
+pearson,transactions,0.8124,0.0776,1.0,0.0268,0.1022,90936
+pearson,dcoilwtico,-0.2828,-0.493,0.0268,1.0,-0.6981,90936
+pearson,active_promo_skus,0.4556,0.7441,0.1022,-0.6981,1.0,90936

@@ -1,0 +1,8 @@
+﻿table_key,file_name,rows,cols,ram_raw_df_mb,ram_raw_mb,total_default_na,total_actual_missing,hidden_missing_gap,slash_dates,unit_noise,comma_decimal,extra_whitespace,truncations,sentinels_m1_9999,negative_anomaly,extreme_outliers,exact_duplicates,key_collisions
+holidays,23_2521001064_PRJ07_TranQuangKien1.csv,350,6,0.034,0.034,177,280,103,49,31,0,192,25,21,0,0,0,0
+oil,23_2521001064_PRJ07_TranQuangKien2.csv,1218,2,0.034,0.034,319,421,102,271,79,35,0,0,28,5,10,12,307
+submission,23_2521001064_PRJ07_TranQuangKien3.csv,28512,2,0.717,0.717,2124,3167,1043,0,3007,1190,2350,0,1027,0,0,0,0
+stores,23_2521001064_PRJ07_TranQuangKien4.csv,54,5,0.003,0.003,29,42,13,0,5,0,18,0,1,0,1,0,0
+test,23_2521001064_PRJ07_TranQuangKien5.csv,28512,5,1.825,1.825,16297,24622,8325,12490,1078,0,8634,68,1860,63,115,0,8579
+train,23_2521001064_PRJ07_TranQuangKien6.csv,3000888,6,232.231,232.231,1257669,1842685,585016,1014311,363906,55293,558526,1170,311793,6330,8771,0,763524
+transactions,23_2521001064_PRJ07_TranQuangKien7.csv,83488,3,3.123,3.123,14099,20904,6805,7248,8780,0,6672,0,4810,311,820,280,5982

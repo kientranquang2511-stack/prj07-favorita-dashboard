@@ -1,0 +1,5 @@
+﻿check_group,variant,param_value,Holdout_RMSLE,Holdout_WMAE,Holdout_RMSE,Holdout_Bias,delta_RMSLE,delta_WMAE,fit_sec
+RandomForest_Estimators,RF_25_Baseline,n_estimators=25,0.50405,80.286,358.765,-18.428,0.0,0.0,51.348
+RandomForest_Estimators,RF_50_Sensitivity,n_estimators=50,0.50376,79.568,356.485,-18.305,-0.00029,-0.718,96.226
+Inverse_Log_Transform,LightGBM_Standard_Expm1,duan_c=1.0,0.44751,75.776,345.401,-2.294,0.0,0.0,21.835
+Inverse_Log_Transform,LightGBM_Duan_Smearing,duan_c=1.151677,0.47202,113.442,419.996,69.44,0.02451,37.666,0.0

@@ -1,0 +1,7 @@
+﻿scenario,sample_rule,model_type,status,n,n_groups,beta,SE,t_stat,CI_95_low,CI_95_high,CI_95%,p_value,R2
+S1,All rows (Full cleaned master),Pooled OLS,estimable,3000888,1782,1.5538,0.0207,74.95,1.5132,1.5945,"[1.5132, 1.5945]",0.0,0.2808
+S1,All rows (Full cleaned master),Fixed Effects OLS (within store x family),estimable,3000888,1782,0.2622,0.0469,5.59,0.1702,0.3542,"[0.1702, 0.3542]",2.3240031371222167e-08,0.2045
+S2,is_reliable_target == True,Pooled OLS,estimable,2604985,1782,1.5625,0.0208,75.08,1.5217,1.6033,"[1.5217, 1.6033]",0.0,0.2824
+S2,is_reliable_target == True,Fixed Effects OLS (within store x family),estimable,2604985,1782,0.2705,0.0475,5.7,0.1774,0.3635,"[0.1774, 0.3635]",1.2254840368073636e-08,0.2039
+S3,is_reliable_target == True & is_promo_imputed == False,Pooled OLS,estimable,1859323,1782,1.5778,0.0207,76.29,1.5373,1.6183,"[1.5373, 1.6183]",0.0,0.2868
+S3,is_reliable_target == True & is_promo_imputed == False,Fixed Effects OLS (within store x family),estimable,1859323,1782,0.2887,0.0476,6.06,0.1954,0.3821,"[0.1954, 0.3821]",1.3501329946916874e-09,0.2068

@@ -1,0 +1,2 @@
+﻿comparison,role,best_model,comparator_model,cluster_unit,n_clusters,n_reliable_obs,n_boot,seed,best_rmsle,comparator_rmsle,delta_rmsle,delta_rmsle_ci95_low,delta_rmsle_ci95_high,best_wmae,comparator_wmae,delta_wmae,delta_wmae_ci95_low,delta_wmae_ci95_high,ci95_excludes_zero_rmsle,ci95_excludes_zero_wmae
+LightGBM vs Seasonal Naive (Same-DOW),Kiểm định xác nhận chính — Confirmatory,LightGBM,Seasonal Naive (Same-DOW),"(store_nbr, family)",1782,24665,2000,42,0.44751,0.58452,-0.13702,-0.18181,-0.09831,75.776,91.216,-15.44,-18.122,-12.918,True,True

@@ -1,0 +1,3 @@
+﻿scenario,affected_count,affected_pct,mean_abs_change,log_scale_change,fe_beta,fe_beta_delta,cv_rmsle_mean,cv_rmsle_delta,cv_wmae_mean,cv_wmae_delta,note
+Keep_Original_Suspect_10x_Selected,0,0.0,0.0,0.0,0.2705,0.0,0.43019,0.0,67.284,0.0,Chinh sach mac dinh: giu nguyen 2509 diem nghi van vung 8x-25x (>500) va chi gan co is_suspect_10x de tranh cat nham dinh khuyen mai/mua vu hop le khi khong co ground truth.
+Hypothetical_Div10_Suspect_10x_Counterfactual,2509,0.0836,4162.377,2.29719,0.2704,-0.0001,0.42892,-0.00127,66.524,-0.76,"Kich ban gia dinh neu chia 10 toan bo nhom nghi van 8x-25x (>500): thay doi 2509 ban ghi (0.0836%), bien do tuyet doi TB 4162.4 don vi."

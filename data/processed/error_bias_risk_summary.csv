@@ -1,0 +1,41 @@
+﻿model,group_type,group_value,n_total,n_reliable,coverage_pct,RMSLE,WMAE,MAE,Bias,Baseline_RMSLE,risk_criterion,bias_sign_convention
+LightGBM,store_nbr,48,528,476,90.15,0.52429,175.582,176.953,-72.162,0.92225,Top_WMAE,pred_minus_actual
+LightGBM,store_nbr,45,528,447,84.66,0.53748,167.535,168.35,17.835,0.89895,Top_WMAE,pred_minus_actual
+LightGBM,store_nbr,44,528,453,85.8,0.55292,165.087,165.571,91.571,0.77668,Top_WMAE,pred_minus_actual
+LightGBM,store_nbr,47,528,448,84.85,0.56206,149.563,150.002,27.551,0.92077,Top_WMAE,pred_minus_actual
+LightGBM,store_nbr,49,528,448,84.85,0.46327,146.756,146.864,100.142,0.87143,Top_WMAE,pred_minus_actual
+LightGBM,store_nbr,49,528,448,84.85,0.46327,146.756,146.864,100.142,0.87143,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_nbr,44,528,453,85.8,0.55292,165.087,165.571,91.571,0.77668,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_nbr,20,528,456,86.36,0.50294,117.18,117.206,-90.613,0.81406,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_nbr,3,528,449,85.04,0.31859,136.169,136.455,88.193,0.35342,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_nbr,36,528,470,89.02,0.48792,105.074,104.209,-85.158,0.52525,Top_Abs_Bias,pred_minus_actual
+LightGBM,family,BEVERAGES,864,754,87.27,0.23382,561.336,559.513,12.407,0.2834,Top_WMAE,pred_minus_actual
+LightGBM,family,GROCERY I,864,762,88.19,0.15657,537.731,537.087,-16.587,0.21157,Top_WMAE,pred_minus_actual
+LightGBM,family,PRODUCE,864,737,85.3,0.22562,326.966,324.706,21.436,0.24323,Top_WMAE,pred_minus_actual
+LightGBM,family,CLEANING,864,742,85.88,0.30499,313.324,315.626,-28.892,0.37142,Top_WMAE,pred_minus_actual
+LightGBM,family,DAIRY,864,756,87.5,0.19937,112.758,112.983,65.278,0.21256,Top_WMAE,pred_minus_actual
+LightGBM,family,DAIRY,864,756,87.5,0.19937,112.758,112.983,65.278,0.21256,Top_Abs_Bias,pred_minus_actual
+LightGBM,family,SCHOOL AND OFFICE SUPPLIES,864,751,86.92,0.99313,50.678,50.74,-50.207,2.0057,Top_Abs_Bias,pred_minus_actual
+LightGBM,family,CLEANING,864,742,85.88,0.30499,313.324,315.626,-28.892,0.37142,Top_Abs_Bias,pred_minus_actual
+LightGBM,family,PERSONAL CARE,864,746,86.34,0.22888,57.749,57.982,-24.032,0.31768,Top_Abs_Bias,pred_minus_actual
+LightGBM,family,PRODUCE,864,737,85.3,0.22562,326.966,324.706,21.436,0.24323,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_type,A,4224,3613,85.54,0.50267,141.458,141.577,24.952,0.84192,Top_WMAE,pred_minus_actual
+LightGBM,store_type,B,3696,3183,86.12,0.45279,76.453,76.579,-23.279,0.64978,Top_WMAE,pred_minus_actual
+LightGBM,store_type,E,3168,2733,86.27,0.46364,73.239,72.821,-38.533,0.52535,Top_WMAE,pred_minus_actual
+LightGBM,store_type,D,8448,7358,87.1,0.4017,69.884,69.452,20.675,0.46047,Top_WMAE,pred_minus_actual
+LightGBM,store_type,Unknown,1584,1386,87.5,0.45675,57.342,57.123,12.249,0.51619,Top_WMAE,pred_minus_actual
+LightGBM,store_type,E,3168,2733,86.27,0.46364,73.239,72.821,-38.533,0.52535,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_type,A,4224,3613,85.54,0.50267,141.458,141.577,24.952,0.84192,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_type,B,3696,3183,86.12,0.45279,76.453,76.579,-23.279,0.64978,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_type,C,7392,6392,86.47,0.45272,50.175,50.341,-21.344,0.53632,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_type,D,8448,7358,87.1,0.4017,69.884,69.452,20.675,0.46047,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_family,Store 1 | PRODUCE,16,13,81.25,0.62286,1665.834,1688.333,-1344.585,0.65463,Top_WMAE,pred_minus_actual
+LightGBM,store_family,Store 48 | CLEANING,16,16,100.0,0.50247,1564.52,1585.285,-1054.75,0.51839,Top_WMAE,pred_minus_actual
+LightGBM,store_family,Store 40 | BEVERAGES,16,15,93.75,0.32777,1362.399,1349.71,-1128.399,0.3644,Top_WMAE,pred_minus_actual
+LightGBM,store_family,Store 44 | GROCERY I,16,13,81.25,0.14896,1310.939,1308.744,1038.725,0.17866,Top_WMAE,pred_minus_actual
+LightGBM,store_family,Store 54 | BEVERAGES,16,14,87.5,0.47431,1292.529,1311.453,-1124.034,0.46909,Top_WMAE,pred_minus_actual
+LightGBM,store_family,Store 1 | PRODUCE,16,13,81.25,0.62286,1665.834,1688.333,-1344.585,0.65463,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_family,Store 36 | BEVERAGES,16,16,100.0,0.39049,1230.719,1216.77,-1216.77,0.41898,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_family,Store 40 | GROCERY I,16,14,87.5,0.24206,1214.987,1214.987,-1184.492,0.25978,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_family,Store 49 | PRODUCE,16,14,87.5,0.18755,1183.759,1186.108,1174.308,0.18623,Top_Abs_Bias,pred_minus_actual
+LightGBM,store_family,Store 40 | BEVERAGES,16,15,93.75,0.32777,1362.399,1349.71,-1128.399,0.3644,Top_Abs_Bias,pred_minus_actual

@@ -1,0 +1,7 @@
+﻿day_category,store_days,n_stores_observed,mean_store_sales,median_store_sales,uplift_vs_normal_pct,within_store_mean_lift_pct,within_store_median_lift_pct,p_value
+Normal Day,83797,54,11619.98,9313.53,0.0,0.0,0.0,1.0
+National Holiday,3996,54,13594.18,10675.44,16.99,16.87,10.96,5.902236593153457e-22
+Regional Holiday,25,8,8181.41,7453.53,-29.59,19.27,7.4,0.09297799319028854
+Local Holiday,320,50,13924.09,9911.82,19.83,5.84,0.76,0.06451307237148285
+Event,2530,54,13951.49,11151.09,20.06,22.09,14.84,3.801564947506146e-38
+Work Day,268,54,12089.19,9210.68,4.04,-2.63,-8.2,0.9766080379486084

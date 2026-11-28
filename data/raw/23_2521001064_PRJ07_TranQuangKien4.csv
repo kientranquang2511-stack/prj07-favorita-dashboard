@@ -1,0 +1,55 @@
+store_nbr,city,state,type,cluster
+1,QUITO,Pichincha,unknown,13
+2,Quito,Pichincha,d,13
+3,chưa rõ,Pichincha,chưa rõ,8
+4,quito,Pichincha,D,N/A
+5,N/A,Santo Domingo de los Tsachilas,D,-
+6,Quito   ,Pichincha,D,13
+7,Quito   ,Pichincha,D,null
+8,quito,PICHINCHA, ,8
+9,QUITO,pichincha,None,6 VND
+10,Quito,Pichincha,c,
+11,Cayambe,Pichincha,B,6
+12,Latacunga,Cotopaxi,C,15
+13,Latacunga,Cotopaxi,C,15
+14,riobamba,Chimborazo,chưa rõ,7
+15,Ibarra,Imbabura,N/A,15
+16,SANTO DOMINGO,Santo Domingo de los Tsachilas,,3
+17,Quito,Pichincha,null,12
+18,Quito   ,Pichincha,b,16
+19,Guaranda   ,Bolivar,None,
+20,Quito,Pichincha,B,6
+21,santo domingo,Santo Domingo de los Tsachilas,B,6
+22,puyo,Pastaza,c,None
+23,chưa rõ,Tungurahua,D,-1
+24,Guayaquil,Guayas,None,1
+25,Salinas,santa elena,D,1
+26,Guayaquil,Guayas,NULL,10
+27,  Daule,?,D,1
+28,,?,E,10
+29,guayaquil,Guayas,E,10
+30,guayaquil,Guayas,null,3
+31,BABAHOYO,None,null,10
+32,Guayaquil,Guayas,c,3
+33,Quevedo   ,Los Rios,c,
+34,Guayaquil,Guayas,B,6 USD
+  35,Playas   ,Guayas,None,30.0
+36,Libertad,,?,10 kg
+37,cuenca,Azuay,D,2 VND
+38,  Loja,Loja,D,4
+39,Cuenca,NULL, ,6
+40,chưa rõ,el oro,c,3
+41,machala,El Oro,None,4
+42,CUENCA,  Azuay,d,2
+43,Esmeraldas,esmeraldas, ,10 %
+44,Quito,Pichincha,A,5
+45,Quito   ,PICHINCHA,A,11
+46,QUITO,Pichincha,A,14
+47,  Quito,Pichincha,A,14
+48,Quito,Pichincha,NULL,14
+49,Quito   ,Pichincha,A,11
+50,Ambato,Tungurahua,N/A,14
+51,Guayaquil   ,Guayas,null,
+52,Manta,MANABI,A,11
+53,Manta,Manabi,None,N/A
+54,  El Carmen,Manabi,C,
